@@ -23,11 +23,8 @@ do next.
 - **Data:** Alex and every ride, number and date in the prototype are made up,
   to show how the app behaves over a few weeks of riding
 
-[Try the prototype](https://rgb-und-cmyk.github.io/pace-prototype/) ·
+[Try the prototype](https://rgb-und-cmyk.github.io/pace-prototype/onboarding/welcome.html) ·
 [See the code and design history on GitHub](https://github.com/rgb-und-cmyk/pace-prototype)
-
-`[Both links only work once the repo is public and GitHub Pages is on. See
-the notes in chat.]`
 
 `[IMG: hero, ride recap on a phone next to Home]`
 
