@@ -22,13 +22,19 @@ Flag any new dependency before adding it.
 - **QA before every commit**, at 375px and desktop: all text ≥ 12px, WCAG AA
   contrast, 44px touch targets, no horizontal scroll, one h1. Fix what it finds.
 - Charts follow the `dataviz` skill; validate any new color ramp.
+- **The repo is public and `main` is live** on GitHub Pages
+  (`https://rgb-und-cmyk.github.io/pace-prototype/`), so every merge publishes.
+  Keep links relative and commit nothing private.
 
 ## Key files
 `css/tokens.css` (tokens, imported by every page) · `index.html` (Home) ·
 `rides/{index,recap,detail}.html` · `progress/` · `goal/` (3-step flow,
 `?from=onboarding|home|recap|progress|settings`) · `settings/` ·
 `onboarding/{welcome,connect}.html` · `concepts/` (prototype map + archived A/B/C) ·
-`CONCEPT.md` (the idea) · `PROJECT.md` (research + decision log) · `NOTES.md` (handoff)
+`CONCEPT.md` (the idea) · `PROJECT.md` (research + decision log) · `NOTES.md` (handoff) ·
+`README.md` (for visitors) · `docs/CASE-STUDY.md` (portfolio case study draft, laid
+out on Squarespace) · `docs/USABILITY-TEST-PLAN.md` · `docs/case-study-images/`
+(screenshots; `mockups/` holds AI-generated scenes)
 
 Every page imports `css/tokens.css?v=N` right after the Google Fonts link; bump
 `N` in every page when tokens change. When copying nav chrome between folders,
@@ -53,7 +59,7 @@ re-check relative links.
 - **Branch per change** from an up-to-date `main` (kebab-case name) → pull
   request with `gh pr create` → she merges on GitHub → delete the branch.
   Never commit to `main`. `gh` is at `C:\Program Files\GitHub CLI\gh.exe`,
-  signed in as `rgb-und-cmyk`.
+  signed in as `rgb-und-cmyk` (in PowerShell, call it with `& "<path>"`).
 - **Commit, push and open PRs only when she asks.** Commit as
   `git -c user.name="Juliana" -c user.email="ju.penna@gmail.com"` and pass
   multi-line messages with `-F <file>` (PowerShell mangles quotes).

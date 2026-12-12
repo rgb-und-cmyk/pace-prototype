@@ -26,7 +26,9 @@ do next.
 [Try the prototype](https://rgb-und-cmyk.github.io/pace-prototype/onboarding/welcome.html) ·
 [See the code and design history on GitHub](https://github.com/rgb-und-cmyk/pace-prototype)
 
-`[IMG: hero, ride recap on a phone next to Home]`
+`[IMG: mockups/hero.jpeg. Two riders with Recap (foldable) and Progress. The
+screen text was redrawn by the AI and is garbled: regenerate, or paste
+13-recap-foldable.png and 06-progress-375.png onto the screens.]`
 
 ---
 
@@ -49,6 +51,8 @@ Desk research and community threads kept pointing to the same things:
    means.
 4. **Getting the data is easy. Understanding it is where people get stuck.**
 
+`[IMG: mockups/the-problem.jpeg]`
+
 I put this into one persona, Alex: early 30s, office job, an entry-level
 Garmin Edge, occasional Strava. Alex checks two or three apps after every ride
 without knowing what to look for, skips heart rate zones because they're
@@ -59,7 +63,8 @@ the rider you follow through the whole prototype.
 > over time."
 > — a rider on [Reddit, r/cycling](https://www.reddit.com/r/cycling/comments/1rvnjd5/whats_your_goto_app_for_analyzing_your_rides/)
 
-`[IMG: persona card or a short competitor comparison]`
+`[IMG: mockups/persona-alex.jpeg, persona card. AI-generated: say so in the
+caption.]`
 
 ---
 
@@ -79,7 +84,7 @@ When I went back to the research, it wasn't asking for more features. It kept
 asking one question, and "am I doing this right?" only has an answer relative
 to a goal. Neither Garmin nor Strava reads a ride against a goal you set.
 
-`[IMG: v1 dashboard, bento grid, light theme]`
+`[IMG: 00-v1-dashboard-desktop.png]`
 
 ---
 
@@ -133,7 +138,7 @@ decode, zones became something the app teaches ride by ride. Each ride gets a
 purpose based on what the goal needs that week (you can change it), and the
 recap tells you whether you hit it.
 
-`[IMG: Progress, the three pillars and the training mix vs what the goal needs]`
+`[IMG: 06-progress-375.png]`
 
 ---
 
@@ -152,7 +157,7 @@ in the headline, status pills with ✓/✕, a card around every section, gray
 eyebrow labels, giant countdowns. I added those to a banned list in the design
 system so they wouldn't come back.
 
-`[IMG: A / B / C side by side, then the final recap]`
+`[IMG: 14-concepts-abc.png, then mockups/recap-phone.jpeg as the final recap]`
 
 ---
 
@@ -163,25 +168,27 @@ your goal asked for an easy one." Below it: planned Z2 vs what you rode, why
 easy rides make you faster, what this ride means for the goal, and your next
 ride. Map and heart rate are one tap away.
 
-`[IMG: recap]`
+`[IMG: 04-recap-375.png, or 13-recap-foldable.png]`
 
 **Home.** "Good morning, Alex. Today is an easy one." Today's ride is the one
 thing that stands out, followed by the goal, this week's plan and the last
 ride.
 
-`[IMG: Home]`
+`[IMG: 05-home-375.png]`
 
 **Progress.** "58 days to go. Two of three on track." Each pillar shows where
 you are and where you need to be. The training mix compares your last three
 weeks of zones with what the goal needs.
 
-`[IMG: Progress]`
+`[IMG: 06-progress-375.png (or 08-ride-detail-375.png if Progress
+is already used above)]`
 
 **Onboarding.** Welcome, goal, connect, then your first recap. You only create
 an account after Pace has shown you something useful, through a "Keep your
 progress" prompt with an emailed sign-in link and no password.
 
-`[IMG: onboarding sequence + Rides calendar]`
+`[IMG: 01-welcome-375.png, 02-goal-375.png, 03-connect-375.png, then
+07-rides-calendar-375.png]`
 
 ---
 
@@ -229,7 +236,7 @@ Color is never the only signal. Calendar days use shapes as well as color,
 and zones have names. One example: missed weeks in a chart failed the 3:1
 contrast minimum for graphics, so I recolored them.
 
-`[IMG: before/after of that contrast fix]`
+`[IMG: before/after of that contrast fix. Not captured yet.]`
 
 ---
 
