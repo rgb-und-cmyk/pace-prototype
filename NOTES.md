@@ -31,9 +31,10 @@ laying out the portfolio case study on Juliana's Squarespace portfolio.
   screens wherever text is readable.
 
 ## Open issues
-- `mockups/hero.jpeg`: the AI redrew both screens and the text is garbled.
-  Regenerate, or paste `13-recap-foldable.png` and `06-progress-375.png` onto
-  the screens (Claude can do the paste).
+- `mockups/hero.jpeg` now has the real screens (13 and 06) at 2496×1664, on
+  branch `hero-mockup-real-screens`, not committed yet. The case study's hero
+  placeholder still says the screens are garbled: update it when the
+  case-study text is next touched.
 - Persona image is AI-generated: say so in its caption.
 - Progress screenshot is placed twice in the case study (goal model and key
   screens): pick one, or use ride detail for the second.
